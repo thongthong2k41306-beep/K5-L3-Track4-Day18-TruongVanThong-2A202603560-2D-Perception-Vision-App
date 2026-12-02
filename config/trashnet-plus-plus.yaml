@@ -1,0 +1,8 @@
+path: ../data/trashnet-plus-plus/YOLO Formet
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 7
+names: [Cable, E-waste, Glass, Medical Waste, Metal, Plastics, Can]
+

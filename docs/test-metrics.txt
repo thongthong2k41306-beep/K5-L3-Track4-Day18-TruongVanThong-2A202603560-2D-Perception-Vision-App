@@ -1,0 +1,15 @@
+Final locked test evaluation (run once)
+Model: models/final.pt
+Image size: 320
+Confidence: 0.20 (selected on validation)
+IoU threshold: 0.60
+Test images: 265
+Instances: 677
+Precision: 0.581
+Recall: 0.462
+mAP50: 0.525
+mAP50-95: 0.289
+
+Per-class mAP50:
+Cable 0.682; E-waste 0.459; Glass 0.331; Medical Waste 0.714;
+Metal 0.627; Plastics 0.465; Can 0.396.

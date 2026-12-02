@@ -6,3 +6,6 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+/data/trashnet-plus-plus/
+/yolov5/
+/yolov5n.pt
